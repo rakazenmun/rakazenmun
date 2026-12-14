@@ -1,5 +1,5 @@
-# Hi there, I'm William!
-### 💻 Computer Science Student @ TJHSST
+# Hi, I'm William Nguyen
+### Student @ TJHSST
 
 <p align="left">
   <a href="https://linkedin.com/in/rakazen"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -7,7 +7,7 @@
   <a href="https://wnbase.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 </p>
 
-I'm a freshman at **Thomas Jefferson High School for Science and Technology (TJHSST)**, passionate about software development.
+I'm a freshman at **Thomas Jefferson High School for Science and Technology (TJHSST)**, and I like CS.
 
 ---
 
